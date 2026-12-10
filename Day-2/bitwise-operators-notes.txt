@@ -7,5 +7,42 @@ bitwise operators are
 2 | (bitwise or)
 3 ~ (bitwise not)
 4 ^ (bitwise X-OR)
-5 >> (bitwise right shift) -- It division by 2 
-6 << (bitwise left shift) -- It Multiple by 2 
+5 >> (bitwise right shift)
+6 << (bitwise left shift)
+
+
+table of bitwise operators
+
+1 AND & - if both condition is true then output will true otherwise False 
+
+A	B	A&B
+0	1	0
+0	0	0
+1	1	1
+1	0	0
+
+
+2 OR | -- if one condition is true then all true otherwise False
+
+A	B	A|B
+0	0	0
+0	1	1
+1	0	1
+1	1	1
+
+3 ~ Not --- its like compliments true to false and false to true
+
+A	~A
+0	1
+0	1
+1	0
+1	0
+
+
+4 X-OR ^ --  if two condition are true and false then result false otherwise true
+
+A	B	A|B
+0	0	0
+0	1	1
+1	0	1
+1	1	0
