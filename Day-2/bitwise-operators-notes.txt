@@ -1,0 +1,11 @@
+what is bitwise operators?
+bitwise operators is used to perform operation of indivisual bits or binary numbers
+
+bitwise operators are 
+
+1 & (bitwise AND)
+2 | (bitwise or)
+3 ~ (bitwise not)
+4 ^ (bitwise X-OR)
+5 >> (bitwise right shift) -- It division by 2 
+6 << (bitwise left shift) -- It Multiple by 2 
